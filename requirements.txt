@@ -1,0 +1,75 @@
+You are required to design and develop a fully responsive, production-ready website using Next.js. The product is an AI-powered CV (Resume) Generator with a modern, professional, and highly polished user experience. The entire application must follow industry-grade UX flows, clean engineering practices, accessibility standards, and scalable architecture.
+
+PROJECT OVERVIEW
+The platform allows users to automatically generate professional CVs by uploading structured files (Excel or TXT), completing or editing extracted data, enhancing content using AI, selecting a CV template, and exporting the final resume in a professional format.
+
+FUNCTIONAL REQUIREMENTS
+
+1) File Upload & Data Extraction
+- Allow users to upload .xlsx, .xls, and .txt files
+- Parse and extract structured CV data including:
+  - Personal information
+  - Professional summary
+  - Education
+  - Work experience
+  - Projects
+  - Skills
+  - Certifications
+- Automatically map extracted data to the correct CV fields
+- If any data is missing, invalid, or unreadable:
+  - Prompt the user to manually complete or correct the information
+  - Clearly highlight missing or problematic fields
+
+2) Manual Editing & Data Management
+- Provide a clean, step-by-step, guided form experience
+- Support inline editing, real-time validation, and section reordering
+- Allow users to add, remove, or rearrange CV sections
+- Implement auto-save and draft persistence
+- Ensure the editing experience is intuitive, fast, and frustration-free
+
+3) Downloadable Input Templates
+- Allow users to download pre-formatted Excel and TXT templates
+- Templates must clearly define expected fields and formatting
+- Users can fill templates offline and re-upload them to extract data automatically
+
+4) AI-Powered Content Enhancement (Grok Integration)
+- Integrate Grok AI to assist with content generation and refinement
+- AI capabilities include:
+  - Writing or improving professional summaries
+  - Expanding or refining work experience descriptions
+  - Enhancing project explanations
+  - Improving skill descriptions
+- AI actions must be optional, previewable, and fully editable before final use
+
+5) CV Template Selection
+- Provide a gallery of modern, ATS-friendly CV templates
+- Display live previews with the user’s real data
+- Allow users to switch templates without losing any information
+- Ensure instant visual updates when templates are changed
+
+6) CV Generation & Export
+- Generate the final CV primarily as a high-quality PDF
+- Optional support for DOCX export
+- Output must be print-ready, professionally aligned, and well-formatted
+
+UI / UX REQUIREMENTS
+- Fully responsive design for mobile, tablet, and desktop
+- Clean, minimal, modern visual style
+- Smooth animations and micro-interactions
+- Clear progress flow: Upload → Edit → Enhance → Template → Export
+- Accessibility-friendly (keyboard navigation, contrast, readable typography)
+- Enterprise-grade polish and usability
+
+TECHNICAL REQUIREMENTS
+- Framework: Next.js (latest stable version)
+- Component-based, modular architecture
+- Clean, maintainable, and scalable code
+- Optimized performance and SEO best practices
+- Designed for future extensions (authentication, saved CVs, versioning)
+
+EXPECTED OUTCOME
+Deliver a fully functional, production-ready CV Generator website that:
+- Feels professionally engineered
+- Provides an exceptional user experience
+- Seamlessly combines automation, manual control, and AI assistance
+- Is fast, modern, intuitive, and visually refined

@@ -1,65 +1,69 @@
-import Image from "next/image";
+import { Button } from "@/components/ui/button";
+import { FileText, Sparkles, LayoutTemplate, Download } from "lucide-react";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="flex flex-col items-center min-h-[calc(100vh-4rem)] bg-gradient-to-b from-indigo-50 to-white">
+      {/* Hero Section */}
+      <section className="w-full py-20 md:py-32 flex flex-col items-center text-center px-4">
+        <div className="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 border-transparent bg-indigo-100 text-indigo-800 mb-6">
+          <Sparkles className="w-3 h-3 mr-1" />
+          Powered by Grok AI
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 max-w-4xl mb-6">
+          Create a Professional Resume in <span className="text-indigo-600">Minutes</span>
+        </h1>
+        <p className="text-lg md:text-xl text-slate-600 max-w-2xl mb-10">
+          Upload your data, let AI enhance your content, pick a stunning template, and export a print-ready PDF. The smartest way to build your career.
+        </p>
+        <div className="flex flex-col sm:flex-row gap-4">
+          <Link href="/builder">
+            <Button size="lg" className="w-full sm:w-auto text-base">
+              Start Building Now
+            </Button>
+          </Link>
+          <Link href="#how-it-works">
+            <Button size="lg" variant="outline" className="w-full sm:w-auto text-base bg-white">
+              See How It Works
+            </Button>
+          </Link>
         </div>
-      </main>
+      </section>
+
+      {/* Features Section */}
+      <section id="how-it-works" className="w-full max-w-6xl py-20 px-4">
+        <div className="grid md:grid-cols-4 gap-8">
+          <div className="flex flex-col items-center text-center p-6 bg-white rounded-2xl shadow-sm border">
+            <div className="h-12 w-12 rounded-full bg-indigo-100 flex items-center justify-center mb-4 text-indigo-600">
+              <FileText className="h-6 w-6" />
+            </div>
+            <h3 className="text-xl font-bold mb-2">1. Upload Data</h3>
+            <p className="text-slate-600 text-sm">Upload your existing CV or our structured Excel/TXT template to instantly extract data.</p>
+          </div>
+          <div className="flex flex-col items-center text-center p-6 bg-white rounded-2xl shadow-sm border">
+            <div className="h-12 w-12 rounded-full bg-indigo-100 flex items-center justify-center mb-4 text-indigo-600">
+              <Sparkles className="h-6 w-6" />
+            </div>
+            <h3 className="text-xl font-bold mb-2">2. AI Enhance</h3>
+            <p className="text-slate-600 text-sm">Let Grok AI rewrite your summaries and experience bullet points for maximum impact.</p>
+          </div>
+          <div className="flex flex-col items-center text-center p-6 bg-white rounded-2xl shadow-sm border">
+            <div className="h-12 w-12 rounded-full bg-indigo-100 flex items-center justify-center mb-4 text-indigo-600">
+              <LayoutTemplate className="h-6 w-6" />
+            </div>
+            <h3 className="text-xl font-bold mb-2">3. Pick Template</h3>
+            <p className="text-slate-600 text-sm">Choose from beautiful, ATS-friendly templates with live, real-time previews.</p>
+          </div>
+          <div className="flex flex-col items-center text-center p-6 bg-white rounded-2xl shadow-sm border">
+            <div className="h-12 w-12 rounded-full bg-indigo-100 flex items-center justify-center mb-4 text-indigo-600">
+              <Download className="h-6 w-6" />
+            </div>
+            <h3 className="text-xl font-bold mb-2">4. Export</h3>
+            <p className="text-slate-600 text-sm">Download your polished CV as a high-quality PDF or DOCX file, ready to send.</p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

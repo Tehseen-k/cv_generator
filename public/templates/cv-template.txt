@@ -1,0 +1,70 @@
+[Personal Info]
+Name: Jane Doe
+Email: jane.doe@example.com
+Phone: +1 555-0123
+Location: San Francisco, CA
+Website: janedoe.dev
+LinkedIn: linkedin.com/in/janedoe
+GitHub: github.com/janedoe
+
+[Intro]
+Frontend engineer focused on building fast, polished, user-centered products.
+
+[Summary]
+Product-minded software engineer with 5+ years of experience building responsive web applications, improving performance, and partnering across engineering, product, and design.
+
+[About]
+I enjoy translating product ideas into reliable digital experiences, balancing clean engineering with thoughtful UX, measurable outcomes, and strong cross-functional collaboration.
+
+[Experience]
+Company: Acme Corp
+Position: Senior Frontend Engineer
+Location: Remote
+StartDate: Jan 2022
+EndDate: Present
+Current: Yes
+Description:
+- Led a redesign of the customer dashboard, improving task completion by 28%.
+- Partnered with backend engineers to reduce page load time by 40%.
+
+[Experience]
+Company: Tech Innovations Inc.
+Position: Frontend Engineer
+Location: New York, NY
+StartDate: Mar 2018
+EndDate: Dec 2020
+Current: No
+Description:
+- Built modern, responsive web interfaces using React and Next.js.
+- Collaborated with designers to improve usability across key product flows.
+
+[Education]
+Institution: State University
+Degree: Bachelor of Science
+FieldOfStudy: Computer Science
+Location: California, USA
+StartDate: Sep 2015
+EndDate: May 2019
+Current: No
+Score: 3.8 GPA
+Highlights: Dean's List, Final Year Project in Distributed Systems
+
+[Skills]
+Category: Programming Languages
+Skill: JavaScript, TypeScript, Python, Java
+
+[Skills]
+Category: Frameworks & Libraries
+Skill: React, Next.js, Node.js, Tailwind CSS
+
+[Projects]
+Name: E-Commerce Platform
+Description: Built a full-stack e-commerce solution with Stripe integration, user authentication, and reporting.
+Url: github.com/janedoe/ecommerce
+Technologies: Next.js, Stripe, Prisma, PostgreSQL
+
+[Certifications]
+Name: AWS Cloud Practitioner
+Issuer: Amazon Web Services
+Date: 2024
+Url: https://aws.amazon.com/certification/
